@@ -1,3 +1,5 @@
+//! Split Audible audiobooks into chapters.
+
 use std::fs;
 use std::num::NonZeroUsize;
 use std::path::PathBuf;

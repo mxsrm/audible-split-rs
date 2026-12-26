@@ -4,7 +4,7 @@ fmt:
     cargo +nightly fmt --all
 
 clippy:
-    cargo +nightly clippy
+    cargo +nightly clippy --locked --all-targets -- -D warnings
 
 # Check dependencies for advisories, licenses, and sources. Needs network access.
 deny:
